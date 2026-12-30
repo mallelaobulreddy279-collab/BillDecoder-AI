@@ -1,0 +1,6 @@
+@import "tailwindcss";
+body{background:radial-gradient(at 80% 0,#7c3aed33,transparent 50%),radial-gradient(at 0 30%,#2563eb33,transparent 45%),#080B14;min-height:100vh;color:#fff;font-family:Inter,"Segoe UI",system-ui,sans-serif}
+.card{background:#141B2Fcc;border:1px solid #818cf833;border-radius:1rem;padding:1.25rem;backdrop-filter:blur(12px)}
+.btn{display:inline-block;background:linear-gradient(90deg,#2563EB,#7C3AED);border-radius:.6rem;padding:.6rem 1.1rem;font-weight:600;cursor:pointer}
+.field{width:100%;min-width:5rem;background:#080B14;border:1px solid #818cf855;border-radius:.5rem;padding:.55rem}
+.muted{color:#9CA3AF}
